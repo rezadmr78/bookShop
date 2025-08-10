@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/cca7570faa.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/login.css">
+    <title>SignIn & SignUp</title>
+</head>
+<body>
+    <nav id="navBar">
+        <h1 class="logo">
+            <span class="greenColor">
+            <i class="fa-solid fa-book-open"></i>
+            <a class="greenColor" href="index.html">کتاب</a> </span>سرا
+        </h1>
+        <ul>
+          <li><a href="./login.html">عضویت</a></li>  
+            <li><a href="./specialSail.html">فروش ویژه</a></li>
+            <li><a href="./mostViewed.html">پرطرفدارترین کتاب ها</a></li>
+            <li><a href="./contact.html">ارتباط با ما</a></li>
+            <li><a href="./cartsale.html">سبد خرید</a></li>
+        </ul>
+    </nav>
+    <!--------navbar end------------------->
+
+    <!-----------main area start---------------->
+    <div class="container2">
+      <form action="./php/backend.php" method="POST">
+
+        <div class="contact-box">
+         <div class="left-c">
+           <h2>عضویت در سایت</h2>
+           <input type="text" name="fname" class="field" placeholder="نام کاربری" required>
+           <input type="email" name="email" class="field" placeholder="ایمیل" required>
+           <input type="password" name="pass" class="field" placeholder="رمز ورود شما" required>
+           <button type="submit" class="btn-contact" name="bnt_sing_in" >ثبت نام</button>
+           <br>
+          </form>
+          <button class="btn-contact1" ><a href="./sign.html">ورود به حساب</a> </button>
+         </div>
+        </div> 
+      
+      </div>
+    <!----------footer start------------->
+    <footer class="footer">
+        <div class="container1">
+          <div class="row">
+            <div class="footer-col">
+              <h4>صفحه اصلی</h4>
+              <ul>
+                <li><a href="./login.html">عضویت و ورود</a></li>
+                <li><a href="./aboutUs.html">درباره ما</a></li>
+                <li><a href="./contact.html">ارتباط با ما</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>راهنمایی</h4>
+              <ul>
+                <li><a href="#">سوالات متداول</a></li>
+                <li><a href="#">سفارش ها</a></li>
+                <li><a href="#">بازگردانی</a></li>
+                <li><a href="#">وضعیت سفارش</a></li>
+                <li><a href="#">روش های پرداخت</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>انواع کتاب ها</h4>
+              <ul>
+                <li><a href="#">فانتزی</a></li>
+                <li><a href="#">علمی</a></li>
+                <li><a href="#">برنامه نویسی</a></li>
+                <li><a href="#">دانشگاهی</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>ما را دنبال کنید</h4>
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+       </footer>
+</body>
+</html>

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./css/styleIndex.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/cca7570faa.js" crossorigin="anonymous"></script>
+    <title>Book Shop</title>
+</head>
+<body>
+    <!-- header and logo -->  
+    <nav id="navBar">
+        <h1 class="logo">
+            <span class="greenColor">
+            <i class="fa-solid fa-book-open"></i>
+            <a class="greenColor" href="index.html">کتاب</a> </span>سرا
+        </h1>
+        <ul>
+            <li><a href="./login.html">عضویت</a></li>
+            <li><a href="./specialSail.html">فروش ویژه</a></li>
+            <li><a href="./mostViewed.html">پرطرفدارترین کتاب ها</a></li>
+            <li><a href="./contact.html">ارتباط با ما</a></li>
+            <li><a href="./cartsale.html">سبد خرید</a></li>
+        </ul>
+    </nav>
+    <!-- header and show case -->
+    <header id="mainArea">
+        <div class="mainArea-content">
+            <section class="mainPara">
+                <p class="para1">
+                    مسئله این نیست که<br>خرید <span class="greenColor">کتاب</span> چقدر <span class="redColor">گرون</span> تموم میشه<br>
+                </p>
+                <p class="para2">
+                    مسئله اینه که<br>اگر <span class="greenColor">کتاب</span> نخونی چقدر برات <span class="redColor">گرون</span> تموم میشه!
+                </p>
+                <a href="./aboutUs.html"><button class="btn-all">بیشتر بخوانید</button></a>
+            </section>
+        </div>
+    </header>
+    <!-------------------------- best sail slider  ---------------------------------->
+    <section class="product"> 
+        <h2 class="product-category">پرطرفدارترین کتاب ها</h2>
+        <button class="pre-btn"><img src="./img/arrow.png" alt=""></button>
+        <button class="nxt-btn"><img src="./img/arrow.png" alt=""></button>
+        <div class="product-container">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/daitel.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">هاروی.ام.دایتل</h2>
+                    <p class="product-short-description">چگونه با c++ برنامه نویسی کنیم</p>
+                    <span class="price">تومان100000</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/codecomplete.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">استیو مک کانل</h2>
+                    <p class="product-short-description">روش های توسعه نرم افزار</p>
+                    <span class="price">144000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/cleancode.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">رابرت سی مارتین</h2>
+                    <p class="product-short-description">کدنویسی تمیز</p>
+                    <span class="price">60000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/workingEffectivity.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">میشل سی.فیدرز</h2>
+                    <p class="product-short-description">کار کردن با کدهای فاقد تست</p>
+                    <span class="price">90000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/designPattern.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">اریک فریمن</h2>
+                    <p class="product-short-description">الگوهای طراحی</p>
+                    <span class="price">75000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/whritingSecurecode.png" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">بن واتسون</h2>
+                    <p class="product-short-description">نوشتن کد امن</p>
+                    <span class="price">50000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/pragmaticProgrammer.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">دیوید توماس</h2>
+                    <p class="product-short-description">برنامه نویس عملگرا</p>
+                    <span class="price">90000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/mythicalMan.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">فرد بروکز</h2>
+                    <p class="product-short-description">مدیریت یک پروژه برنامه نویسی</p>
+                    <span class="price">100000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/weapons.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">برد اسمیت</h2>
+                    <p class="product-short-description">ابزارها و سلاح ها</p>
+                    <span class="price">60000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/perls.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">ناتان متزلر</h2>
+                    <p class="product-short-description">برنامه نویسی پرل برای تازه کارها</p>
+                    <span class="price">600000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/hiddenCode.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">چارلز پتزولد</h2>
+                    <p class="product-short-description">زبان پنهان سخت افزار و نرم افزار رایانه ای</p>
+                    <span class="price">100000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="./img/introductionAlgorithm.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">توماس کورمن</h2>
+                    <p class="product-short-description">مقدمه ای بر الگوریتم ها</p>
+                    <span class="price">60000تومان</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!------------------------ best sail slider end---------------> 
+
+    <!-----------------categories start------------------->
+    <div class="container5">
+    <div class="category">
+        <div class="max-width">
+            <h1>our category</h1>
+            <div class="content-cate">
+                <div class="card-cate">
+                    <div class="box-cate">
+                        <i class="fa-solid fa-book-skull"></i>
+                        <h3>فانتزی</h3>
+                        <p>
+                            انواع داستان های تخیلی رمان های جذاب عالم تخیل و رویا داستان های زیبا
+                            و.........
+                        </p>
+                    </div>
+                </div>
+                <div class="card-cate">
+                    <div class="box-cate">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>برنامه نویسی</h3>
+                        <p>
+                            انواع کتاب های برنامه نویسی طراحی وب تحلیل الگوریتم مباحث جدید حوزه کامپیوتری
+                            و.........
+                        </p>
+                    </div>
+                </div>
+                <div class="card-cate">
+                    <div class="box-cate">
+                        <i class="fa-solid fa-microscope"></i>
+                        <h3>علمی</h3>
+                        <p>
+                            انواع کتاب های علوم فیزیک زیست شناسی جغرافیا گسسته ریاضیات فلسفه
+                            و......
+                        </p>
+                    </div>
+                </div>
+                <div class="card-cate">
+                    <div class="box-cate">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h3>دانشگاهی</h3>
+                        <p>
+                            یکی از مهم ترین دغدغه های دانشجویان در مقاطع مختلف دانشگاهی برای خرید
+                            یک کتاب مناسب به عنوان مرجع میباشد
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>  
+    <!-----------------categories end------------------->
+
+    <!----------------new arrivals start-------------------------->
+    <div class="back-newarrival">
+    <div class="container4">
+        <div class="card">
+            <div class="img-box">
+                <img src="./img/dade.jpg" alt="">
+            </div>
+            <div class="textNew">
+                <h2>داده کاوی</h2>
+                <p>
+                    داده ها یکی از مولفه های با ارزش دنیای امروز تلقی میشود و بدون شک 
+                    جمع آوری و تحلیل داده ها برای سازمان ها و شرکت ها حتی زندگی روزمره افراد
+                    سودمند است .
+                </p>
+                <a href="##" class="btn-shop">
+                    <i class="fa-solid fa-cart-shopping"></i>اضافه کردن به سبد خرید
+                </a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="img-box">
+                <img src="./img/amalgera.jpg" alt="">
+            </div>
+            <div class="textNew">
+                <h2>برنامه نویس عملگرا</h2>
+                <p>
+                    این کتاب ذهنیت و زیرساخت ذهنی مارا به چالش میکشد مارا با بنیاد تفکر عملگرا 
+                    آشنا میکند به ما میگوید چگونه فکر کنیم تا از کارمان لذت ببریم و سرنوشت زندگی حرفه ای 
+                    خود را به دست خودمان رقم بزنیم.
+                </p>
+                <a href="#" class="btn-shop">
+                    <i class="fa-solid fa-cart-shopping"></i>اضافه کردن به سبد خرید
+                </a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="img-box">
+                <img src="./img/yadgiriamig.jpg" alt="">
+            </div>
+            <div class="textNew">
+                <h2>یادگیری عمیق برای انسان ها</h2>
+                <p>
+                    این کتاب به شما کمک میکند تا درک بهتری نسبت به شبکه های عصبی داشته باشید
+                    الگوریتم های یادگیری عمیق زیر مجموعه ای از الگوریتم های یادگیری ماشین ها 
+                    هستند. هدف آنها کشف چندیدن سطح از بازنمود های توزیع شده از داده ورودی میباشد.
+                </p>
+                <a href="#" class="btn-shop">
+                    <i class="fa-solid fa-cart-shopping"></i>اضافه کردن به سبد خرید
+                </a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="img-box">
+                <img src="./img/blockchin.jpg" alt="">
+            </div>
+            <div class="textNew">
+                <h2>بلاکچین</h2>
+                <p>
+                    کتاب بلاک چین و رمز ارزها تلاش دارد به زبان ساده شمارا با مفاهیم
+                    پایه ارز دیجیتال فناوری بلاک چین استخراج رمز ارز نحوه خرید و فروش و سرمایه 
+                    گذاری آشنا کند.
+                </p>
+                <a href="#" class="btn-shop">
+                    <i class="fa-solid fa-cart-shopping"></i>اضافه کردن به سبد خرید
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+    <!----------------new arrivals end-------------------------->
+
+    <!--------------special sail start--------------------------->
+    <section class="product"> 
+        <div class="product-category">
+        <h2>فروش ویژه</h2>
+        </div>
+        <button class="pre-btn"><img src="./img/arrow.png" alt=""></button>
+        <button class="nxt-btn"><img src="./img/arrow.png" alt=""></button>
+        <div class="product-container">
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/nazaeie.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">پیتر لینز</h2>
+                    <p class="product-short-description">نظریه زبان ها و ماشین ها</p>
+                    <span class="price">90000تومان</span><span class="actual-price">180000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/signal.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">آلن اپنهایم</h2>
+                    <p class="product-short-description">سیگنال ها وسیستم ها</p>
+                    <span class="price">50000تومان</span><span class="actual-price">100000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/tarahiprog.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">رابرت سبستا</h2>
+                    <p class="product-short-description">طراحی و پیاده سازی زبان های برنامه نویسی</p>
+                    <span class="price">90000تومان</span><span class="actual-price">180000</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/cloud.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">جعفرنژاد قمی</h2>
+                    <p class="product-short-description">رایانش ابری</p>
+                    <span class="price">100000تومان</span><span class="actual-price">200000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/veilog.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">توماس و موربی</h2>
+                    <p class="product-short-description">طراحی سخت افزاری با وریلاگ</p>
+                    <span class="price">60000تومان</span><span class="actual-price">120000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/center.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">ناتان متزلر</h2>
+                    <p class="product-short-description">طراحی پردازنده مرکزی</p>
+                    <span class="price">600000تومان</span><span class="actual-price">120000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/nano.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">بن جاما</h2>
+                    <p class="product-short-description">نانو تکنولوژی سخت افزار</p>
+                    <span class="price">100000تومان</span><span class="actual-price">200000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/introductionAlgorithm.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">توماس کورمن</h2>
+                    <p class="product-short-description">مقدمه ای بر الگوریتم ها</p>
+                    <span class="price">60000تومان</span><span class="actual-price">120000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/madarmantegi.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">موریس مانو</h2>
+                    <p class="product-short-description">طراحی دیجیتال</p>
+                    <span class="price">60000تومان</span><span class="actual-price">120000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/hoshMasnoei.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">استوارت راسل</h2>
+                    <p class="product-short-description">هوش مصنوعی</p>
+                    <span class="price">100000تومان</span><span class="actual-price">200000تومان</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="discount-tag">50% off</span>
+                    <img src="./img/shabake.jpg" class="product-thumb" alt="">
+                    <button class="card-btn">add to wishlist</button>
+                </div>
+                <div class="product-info">
+                    <h2 class="product-brand">بهروز فروزان</h2>
+                    <p class="product-short-description">شبکه و انتقال داده</p>
+                    <span class="price">100000تومان</span><span class="actual-price">200000تومان</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--------------special sail start--------------------------->
+    <!--------------------customers comments start-->
+    <div class="testimonials">
+        <div class="inner">
+          <h1>نظر کاربران</h1>
+          <div class="border"></div>
+  
+          <div class="row">
+            <div class="col">
+              <div class="testimonial">
+                <img src="./img/p2.jpg" alt="">
+                <div class="name">رضا احمدی</div>
+                <p> 
+                    در این سایت میتوانید به راحتی میتوانید کتاب مدنظر خود را پیدا کنید .
+                    بعد از خرید کتاب نیز ارسال سفارش سریع انجام شد.
+                </p>
+              </div>
+            </div>
+  
+            <div class="col">
+              <div class="testimonial">
+                <img src="./img/p2.jpg" alt="">
+                <div class="name">محمد محمدی</div>
+                <p>
+                   تنوع کتاب های موجود بسیار زیاده. 
+                   و گزینه های انتخاب را بیشتر میکنه از ویژگی های سایت میشه به سرعت بالا و
+                   تم سایت اشاره کرد
+                </p>
+              </div>
+            </div>
+  
+            <div class="col">
+              <div class="testimonial">
+                <img src="./img/p1.png" alt="">
+                <div class="name">علی موسوی</div>
+                <p>
+                   از ویژگی های این وب سایت میشه به داشتن طبقه بندی کتاب ها 
+                   و قیمت مناسب کتاب اشاره کردش.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!--------------------customers comments end-->
+
+    <!--    footer start      -->
+    <footer class="footer">
+        <div class="container1">
+          <div class="row">
+            <div class="footer-col">
+              <h4>صفحه اصلی</h4>
+              <ul>
+                <li><a href="./login.html">عضویت و ورود</a></li>
+                <li><a href="./aboutUs.html">درباره ما</a></li>
+                <li><a href="./contact.html">ارتباط با ما</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>راهنمایی</h4>
+              <ul>
+                <li><a href="#">سوالات متداول</a></li>
+                <li><a href="#">سفارش ها</a></li>
+                <li><a href="#">بازگردانی</a></li>
+                <li><a href="#">وضعیت سفارش</a></li>
+                <li><a href="#">روش های پرداخت</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>انواع کتاب ها</h4>
+              <ul>
+                <li><a href="#">فانتزی</a></li>
+                <li><a href="#">علمی</a></li>
+                <li><a href="#">برنامه نویسی</a></li>
+                <li><a href="#">دانشگاهی</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>ما را دنبال کنید</h4>
+              <div class="social-links">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+       </footer>
+    <!--    footer end      -->
+    <script src="./js1.js"></script>
+</body>
+</html>
+
+<!----------------------------------------------------------
+      this website build by reza yadegari  for karamozi computer
+    2022/5/25 
+    00:05 -->
